@@ -12,6 +12,7 @@ h1,h2,h3{text-wrap:balance}
 h2{font-size:clamp(1.9rem,4.5vw,2.75rem);line-height:1.15}
 video,img{display:block}
 [lang=ar]{font-family:"Scheherazade New",serif}
+.keep{white-space:nowrap}
 .sign{font-family:"Scheherazade New",serif;font-weight:400}
 
 .top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:1rem}
