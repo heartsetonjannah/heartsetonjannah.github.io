@@ -59,12 +59,8 @@ section{scroll-margin-top:1.5rem;padding-bottom:clamp(4rem,9vw,7rem)}
 .follow .mail a{display:inline-block;padding:.4rem 0;color:var(--amber);text-underline-offset:.2em}
 .follow .mail a:hover{color:var(--cream)}
 
-.app{border-top:1px solid #2c5254;padding-top:2.5rem;padding-bottom:2.5rem;font-size:1rem}
-.app h2{font-size:1.25rem}
-.app p,.app ul{margin:.7rem 0;max-width:68ch}
-.app ul{padding-left:1.2rem}
-.app a,.foot a{color:var(--amber);text-underline-offset:.2em}
-.foot{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.6rem;padding-bottom:2.5rem;font-size:1rem}
+.foot a{color:var(--amber);text-underline-offset:.2em}
+.foot{border-top:1px solid #2c5254;padding-top:1.5rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.6rem;padding-bottom:2.5rem;font-size:1rem}
 .foot a{padding:.6rem 0}
 .foot button{margin-left:auto;min-height:44px;padding:.4rem 1rem;border-radius:999px;border:1px solid #54807f;background:none;color:var(--cream);font:inherit;cursor:pointer}
 .foot button:hover{border-color:var(--amber)}
