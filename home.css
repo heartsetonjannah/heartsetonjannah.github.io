@@ -46,6 +46,14 @@ section{scroll-margin-top:1.5rem;padding-bottom:clamp(4rem,9vw,7rem)}
 .card .go{display:inline-block;margin-top:.6rem;color:var(--amber);text-decoration:underline;text-underline-offset:.25em}
 .card:hover .go{color:var(--cream)}
 
+.map .card{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;border-radius:18px;overflow:hidden;background:var(--teal-up)}
+.map img{width:100%;height:100%;min-height:20rem;object-fit:cover}
+.map .card div{padding:clamp(1.4rem,3.5vw,3rem)}
+.map h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.map p{margin-top:.8rem;color:var(--cream)}
+.map small{display:block;margin-top:1rem;color:var(--soft);font-size:.85rem}
+.tag{display:inline-block;margin-bottom:.9rem;padding:.15rem .8rem;border:1px solid var(--amber);border-radius:999px;color:var(--amber);font-size:1rem}
+
 .quiz{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem 2rem;margin-top:clamp(2rem,4vw,3rem);padding:1.6rem clamp(1.25rem,3vw,2.2rem);border-radius:14px;background:var(--teal-up)}
 .quiz h3{font-size:1.4rem;line-height:1.25}
 .quiz p{margin-top:.25rem}
@@ -72,6 +80,8 @@ section{scroll-margin-top:1.5rem;padding-bottom:clamp(4rem,9vw,7rem)}
 .start .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -1.25rem;padding:0 1.25rem 1rem;scroll-padding:1.25rem}
 .start .card{flex:0 0 76%;scroll-snap-align:start}
 .series .grid{grid-template-columns:1fr;gap:2.25rem}
+.map .card{grid-template-columns:1fr}
+.map img{height:auto;min-height:0;aspect-ratio:8/5}
 .foot button{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
