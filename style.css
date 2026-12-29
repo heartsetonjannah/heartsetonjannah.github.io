@@ -18,4 +18,10 @@ li{margin:.35rem 0}
 .links a{display:inline-block;padding:.7rem 1.3rem;border-radius:8px;background:#f2b45a;color:#0b2a2c;font-weight:700;text-decoration:none}
 .links a:hover{background:#fff3d8}
 footer{border-top:1px solid #2c5254;padding-top:1.2rem;padding-bottom:2.5rem;font-size:1rem}
-footer a{margin-right:1.4rem}
+footer a{margin-inline-end:1.4rem}
+@font-face{font-family:"Scheherazade New";src:url(scheherazade-new.woff) format("woff");font-display:swap}
+html[lang=ar] body{font-family:"Scheherazade New","Noto Naskh Arabic","Geeza Pro",serif;font-size:1.4rem;line-height:1.8}
+html[lang=ar] :is(h1,h2){line-height:1.45}
+html[lang=ar] h2{font-size:1.75rem}
+html[lang=ar] header a{font-size:1.5rem}
+html[lang=ar] footer{font-size:1.2rem}

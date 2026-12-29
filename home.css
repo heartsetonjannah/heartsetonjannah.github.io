@@ -22,6 +22,10 @@ video,img{display:block}
 .top nav a{text-decoration:none;padding:.6rem 0}
 .top nav a:hover{color:var(--amber)}
 
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border:1px solid #54807f;border-radius:999px;text-decoration:none}
+.lang:hover{border-color:var(--amber);color:var(--amber)}
+.lang[lang=ar]{font-size:1.3rem;line-height:1.2}
+
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:.55rem 1.35rem;border-radius:999px;font-weight:700;text-decoration:none;background:var(--amber);color:var(--teal);border:2px solid var(--amber)}
 .btn:hover{background:var(--cream);border-color:var(--cream)}
 .btn.line{background:none;color:var(--cream);border-color:#54807f}
@@ -67,10 +71,11 @@ section{scroll-margin-top:1.5rem;padding-bottom:clamp(4rem,9vw,7rem)}
 .follow .mail a{display:inline-block;padding:.4rem 0;color:var(--amber);text-underline-offset:.2em}
 .follow .mail a:hover{color:var(--cream)}
 
+.copy{color:var(--soft)}
 .foot a{color:var(--amber);text-underline-offset:.2em}
 .foot{border-top:1px solid #2c5254;padding-top:1.5rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.6rem;padding-bottom:2.5rem;font-size:1rem}
 .foot a{padding:.6rem 0}
-.foot button{margin-left:auto;min-height:44px;padding:.4rem 1rem;border-radius:999px;border:1px solid #54807f;background:none;color:var(--cream);font:inherit;cursor:pointer}
+.foot button{margin-inline-start:auto;min-height:44px;padding:.4rem 1rem;border-radius:999px;border:1px solid #54807f;background:none;color:var(--cream);font:inherit;cursor:pointer}
 .foot button:hover{border-color:var(--amber)}
 
 @media (max-width:760px){
@@ -82,6 +87,18 @@ section{scroll-margin-top:1.5rem;padding-bottom:clamp(4rem,9vw,7rem)}
 .series .grid{grid-template-columns:1fr;gap:2.25rem}
 .map .card{grid-template-columns:1fr}
 .map img{height:auto;min-height:0;aspect-ratio:8/5}
-.foot button{margin-left:0}
+.foot button{margin-inline-start:0}
+.top .lang{margin-inline-start:auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+html[lang=ar]{--serif:"Scheherazade New","Noto Naskh Arabic","Geeza Pro",serif}
+html[lang=ar] body{font-size:1.4rem;line-height:1.75}
+html[lang=ar] :is(h1,h2,h3){line-height:1.45;letter-spacing:0}
+html[lang=ar] .hero h1{font-size:clamp(2.7rem,6.4vw,4.8rem);line-height:1.35}
+html[lang=ar] .hero p{font-size:1.5rem}
+html[lang=ar] .card h3,html[lang=ar] .quiz h3{font-size:1.65rem}
+html[lang=ar] .foot{font-size:1.25rem}
+html[lang=ar] :is(.tag,.map small,.copy){font-size:1.15rem}
+html[lang=ar] [lang=en]{font-family:Constantia,"Palatino Linotype",Palatino,Georgia,serif}
+html[lang=ar] .lang{font-size:1.05rem}
